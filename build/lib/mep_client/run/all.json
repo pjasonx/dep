@@ -1,0 +1,14 @@
+[
+    {
+        "model": "qwen-plus",
+        "benchmark": "111"
+    },
+    {
+        "model": "qwen-plus",
+        "benchmark": "BiPaR"
+    },
+    {
+        "model": "deepseek",
+        "benchmark": "BiPaR"
+    }
+]

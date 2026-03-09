@@ -1,0 +1,12 @@
+tqdm
+nltk
+pandas
+jsonlines
+requests
+websocket-client
+dashscope
+tencentcloud-sdk-python
+jieba
+rouge_chinese
+scikit-learn
+evaluate

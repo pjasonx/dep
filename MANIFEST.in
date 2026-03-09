@@ -1,0 +1,28 @@
+include README.md
+include LICENSE
+include setup.py
+include setup.cfg
+include MANIFEST.in
+
+recursive-include mep_client *.py *.json
+recursive-exclude mep_client/final_results *
+recursive-exclude mep_client/log *
+
+include llm/BaseModel.py
+include llm/__init__.py
+include llm/config.py
+include method_server/*.py
+
+recursive-include method_server/eval *.py *.py *.txt *.md
+
+global-exclude config_backup.py
+global-exclude __pycache__
+global-exclude *.pyc
+global-exclude *.pyo
+global-exclude *.pyd
+global-exclude *.parquet
+global-exclude *.arrow
+global-exclude .gitignore
+global-exclude .git
+global-exclude .idea
+global-exclude *.egg-info
