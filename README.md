@@ -63,7 +63,8 @@ The evaluation protocol utilizes a **three-tier architecture** design, including
 │  └──────────────────┘    │    │  └──────────────────┘    │
 └──────────────────────────┘    └──────────────────────────┘
 ```
-![System Architecture Diagram](tutorial_fig0.png)
+
+![System Architecture Diagram](./source/tutorial_fig0.png)
 ---
 ## Getting Started
 
